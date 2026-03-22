@@ -7,6 +7,32 @@
       "is_summonable": true
     },
 
+    "component_groups": {
+
+      "fase_dios": {
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "deals_damage": false
+            }
+          ]
+        },
+
+        "minecraft:regeneration": {
+          "value": 80
+        },
+
+        "minecraft:movement": {
+          "value": 0.6
+        },
+
+        "minecraft:attack": {
+          "damage": 60
+        }
+      }
+
+    },
+
     "components": {
 
       "minecraft:type_family": {
@@ -23,12 +49,24 @@
       },
 
       "minecraft:movement": {
-        "value": 0.40
+        "value": 0.4
       },
 
       "minecraft:knockback_resistance": {
         "value": 1
       }
+    },
+
+    "events": {
+
+      "activar_fase_dios": {
+        "add": {
+          "component_groups": [
+            "fase_dios"
+          ]
+        }
+      }
+
     }
   }
 }
